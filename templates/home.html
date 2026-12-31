@@ -1,0 +1,305 @@
+{% load static%}
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>House Crew | Expert Home Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="{% static 'style.css' %}" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="logo"><span>HC</span> House Crew</a>
+        <select class="location" aria-label="Select location">
+          <option>📍 Bangalore</option>
+        </select>
+        <input
+          class="nav-search"
+          type="search"
+          placeholder="Search for services"
+          aria-label="Search for services"
+        />
+        <div class="nav-buttons">
+          <button type="button" class="btn btn-outline">Login</button>
+          <button type="button" class="btn">Sign Up</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="container hero">
+        <div>
+          <h1>Expert Home Services, Right at Your Doorstep</h1>
+          <p>Book trusted professionals for all your home service needs.</p>
+          <form class="search-box" action="#services">
+            <input
+              type="search"
+              placeholder="Search for services"
+              aria-label="Search for services"
+            />
+            <button type="submit" class="btn">Search</button>
+          </form>
+        </div>
+        <img
+          src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=900&q=80"
+          alt="Home service professional at work"
+        />
+      </section>
+
+      <!-- Popular services -->
+      <section class="section container" id="services">
+        <h2>Popular Services</h2>
+        <div class="service-grid">
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1631545806609-35d4ae440431?auto=format&fit=crop&w=600&q=80"
+              alt="AC Repair &amp; Service"
+              loading="lazy"
+            />
+            <h3>AC Repair &amp; Service</h3>
+            <p>Starts at ₹499</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=600&q=80"
+              alt="Electrician"
+              loading="lazy"
+            />
+            <h3>Electrician</h3>
+            <p>Starts at ₹149</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?auto=format&fit=crop&w=600&q=80"
+              alt="Plumber"
+              loading="lazy"
+            />
+            <h3>Plumber</h3>
+            <p>Starts at ₹149</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=600&q=80"
+              alt="Home Cleaning"
+              loading="lazy"
+            />
+            <h3>Home Cleaning</h3>
+            <p>Starts at ₹999</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=600&q=80"
+              alt="Salon for Women"
+              loading="lazy"
+            />
+            <h3>Salon for Women</h3>
+            <p>Starts at ₹399</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=600&q=80"
+              alt="Sofa Cleaning"
+              loading="lazy"
+            />
+            <h3>Sofa Cleaning</h3>
+            <p>Starts at ₹449</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1632935190508-bd46801fa9d8?auto=format&fit=crop&w=600&q=80"
+              alt="Pest Control"
+              loading="lazy"
+            />
+            <h3>Pest Control</h3>
+            <p>Starts at ₹799</p>
+          </article>
+          <article class="card">
+            <img
+              src="https://images.unsplash.com/photo-1562259949-e8e7689d7828?auto=format&fit=crop&w=600&q=80"
+              alt="Painting Services"
+              loading="lazy"
+            />
+            <h3>Painting Services</h3>
+            <p>Starts at ₹2,499</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Categories -->
+      <section class="section grey">
+        <div class="container">
+          <h2>Service Categories</h2>
+          <div class="category-grid">
+            <a class="category" href="#services">
+              <img
+                src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=80"
+                alt=""
+                loading="lazy"
+              />
+              <span
+                ><strong>Home repairs</strong>AC, electrical and plumbing
+                fixes</span
+              >
+            </a>
+            <a class="category" href="#services">
+              <img
+                src="https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=800&q=80"
+                alt=""
+                loading="lazy"
+              />
+              <span
+                ><strong>Cleaning and pest control</strong>Deep cleans for homes
+                and sofas</span
+              >
+            </a>
+            <a class="category" href="#services">
+              <img
+                src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=800&q=80"
+                alt=""
+                loading="lazy"
+              />
+              <span
+                ><strong>Beauty and wellness</strong>Salon services in your own
+                space</span
+              >
+            </a>
+            <a class="category" href="#services">
+              <img
+                src="https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=800&q=80"
+                alt=""
+                loading="lazy"
+              />
+              <span
+                ><strong>Painting and makeovers</strong>Fresh walls, tidy
+                finish</span
+              >
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Why choose us -->
+      <section class="section container">
+        <h2>Why Choose House Crew?</h2>
+        <div class="feature-grid">
+          <div class="feature">
+            <span aria-hidden="true">✅</span>
+            <h3>Verified Professionals</h3>
+            <p>Background-checked and trained experts.</p>
+          </div>
+          <div class="feature">
+            <span aria-hidden="true">💰</span>
+            <h3>Affordable Pricing</h3>
+            <p>Clear prices before you book.</p>
+          </div>
+          <div class="feature">
+            <span aria-hidden="true">⏱️</span>
+            <h3>On-Time Service</h3>
+            <p>We arrive in the slot you choose.</p>
+          </div>
+          <div class="feature">
+            <span aria-hidden="true">🛡️</span>
+            <h3>Quality Assurance</h3>
+            <p>Not happy? We will make it right.</p>
+          </div>
+          <div class="feature">
+            <span aria-hidden="true">📅</span>
+            <h3>Easy Booking</h3>
+            <p>Pick a service, a time, and relax.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Offer -->
+      <section class="container offer">
+        <div>
+          <h2>Get 20% OFF on Your First Booking</h2>
+          <p>Sign up today and save on any home service.</p>
+        </div>
+        <a href="#services" class="btn btn-light">Book a service</a>
+      </section>
+
+      <!-- Reviews -->
+      <section class="section grey">
+        <div class="container">
+          <h2>Customer Reviews</h2>
+          <div class="review-grid">
+            <blockquote class="review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>
+                The cleaner was punctual and thorough. My kitchen looks brand
+                new.
+              </p>
+              <footer>Priya Sharma</footer>
+            </blockquote>
+            <blockquote class="review">
+              <div class="stars" aria-label="4 out of 5 stars">★★★★☆</div>
+              <p>
+                Quick AC service and a fair price. The technician explained the
+                problem clearly.
+              </p>
+              <footer>Rahul Menon</footer>
+            </blockquote>
+            <blockquote class="review">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>
+                A relaxing salon session at home. Neat setup and very polite
+                staff.
+              </p>
+              <footer>Ananya Rao</footer>
+            </blockquote>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div id="about">
+          <h3>About House Crew</h3>
+          <p>
+            House Crew connects Bangalore homes with skilled service
+            professionals.
+          </p>
+        </div>
+        <div id="contact">
+          <h3>Contact Us</h3>
+          <p>
+            hello@housecrew.example<br />+91 00000 00000<br />Bangalore,
+            Karnataka
+          </p>
+        </div>
+        <div>
+          <h3>Services</h3>
+          <a href="#services">AC Repair</a>
+          <a href="#services">Cleaning</a>
+          <a href="#services">Salon for Women</a>
+          <a href="#services">Painting</a>
+        </div>
+        <div>
+          <h3>Company</h3>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms and Conditions</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <p>© 2026 House Crew</p>
+        <nav aria-label="Social media">
+          <a href="https://facebook.com">Facebook</a>
+          <a href="https://instagram.com">Instagram</a>
+          <a href="https://x.com">X</a>
+          <a href="https://linkedin.com">LinkedIn</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
